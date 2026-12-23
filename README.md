@@ -2,6 +2,8 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=e6122b&size=35&center=true&vCenter=true&width=1000&lines=Hello,+my+name+is+David+Vilas;Software+Engineering+student;Front-end+%26+Full-stack+developer;Welcome!+:%29)](https://git.io/typing-svg)
 
+<img align="right" height="150" src="https://i.pinimg.com/originals/b6/70/6f/b6706f387373d0a23a19519676f06a5a.gif" />
+
 ## About me
 
 - 🎓 8th-semester Software Engineering student at Universidade Católica do Salvador
@@ -10,6 +12,20 @@
 - 🌎 Portuguese, English (intermediate), Spanish (basic)
 
 ## Tech stack
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo" />
+</div>
 
 **Languages:** JavaScript · TypeScript · Java · HTML · CSS
 
