@@ -2,7 +2,6 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=e6122b&size=35&center=true&vCenter=true&width=1000&lines=Hello,+my+name+is+David+Vilas;Software+Engineering+student;Front-end+%26+Full-stack+developer;Welcome!+:%29)](https://git.io/typing-svg)
 
-<img align="right" height="150" src="https://i.pinimg.com/originals/b6/70/6f/b6706f387373d0a23a19519676f06a5a.gif" />
 
 ## About me
 
@@ -35,14 +34,6 @@
 
 **Tools:** Git · Power BI · Excel
 
-## Featured projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [Biblioflix](https://github.com/celesteadoq/haroldo) ([live](https://biblioflix.onrender.com)) | Subscription-based digital reading platform (MVP) | React, TypeScript, Node.js, Prisma |
-| [NeuroWALLet](https://github.com/celesteadoq/NeuroWALLet) | Front-end of a financial portal with Open Finance (team project) | Angular, TypeScript |
-| [Student app](https://github.com/celesteadoq/ionic-elton) | Mobile app with news, profile and tuition area | Ionic, Angular |
-| UI components: [Angular](https://github.com/celesteadoq/A_elton) · [Vue](https://github.com/celesteadoq/vue_elton) | The same component set built in two frameworks | Angular, Vue.js |
 
 ## GitHub activity
 
